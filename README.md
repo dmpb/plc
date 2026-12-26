@@ -120,7 +120,9 @@ No hay cuentas ni servidor. El responsable entrega un archivo cifrado y decide q
 
 1. En **Ajustes, General**, pulse **Buscar actualizaciones**.
 2. Si hay una versión nueva, pulse **Descargar**.
-3. Pulse **Respaldar, cerrar e instalar** y siga los pasos. En Mac, elija **Reemplazar**.
+3. Pulse **Actualizar y reiniciar**. El programa hace un respaldo, se cierra y vuelve a abrirse ya actualizado.
+
+Hasta la versión 1.4.0, el botón se llama **Respaldar, cerrar e instalar** y abre el instalador: siga los pasos y, en Mac, elija **Reemplazar**. Lo mismo ocurre si el equipo no permite reemplazar el programa solo.
 
 Los datos se guardan aparte del programa y se conservan. Conviene que todos los que comparten datos usen la misma versión.
 
