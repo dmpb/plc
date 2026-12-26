@@ -112,9 +112,9 @@ No hay cuentas ni servidor. El responsable entrega un archivo cifrado y decide q
 
 1. El responsable agrega al hermano en **Ajustes, Usuarios** y elige qué puede ver o editar.
 2. Prepara su archivo en **Importar y exportar**, y le da la contraseña **por otro medio**.
-3. El hermano instala el programa, pulsa **Abrir archivo recibido** y trabaja en su copia.
+3. El hermano instala el programa, pulsa **Abrir archivo recibido** y trabaja en su copia. Si ya había creado una copia principal, abre el archivo en **Importar y exportar, Importar** y pulsa **Usar este archivo**.
 4. Al terminar, pulsa **Devolver mis cambios** y envía ese archivo.
-5. El responsable revisa cada diferencia y le prepara una versión nueva.
+5. El responsable revisa cada diferencia y le prepara una versión nueva. El hermano la abre en **Inicio**, con **Abrir una versión nueva**.
 
 ## Actualizar
 
