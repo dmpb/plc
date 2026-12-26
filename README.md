@@ -92,7 +92,7 @@ Esos avisos aparecen porque el programa no tiene una firma comercial. Instálelo
 
 ## Importar personas desde Excel
 
-1. Vaya a **Importar y exportar, Excel o CSV** y pulse **Descargar plantilla de Excel**.
+1. Vaya a **Traer datos, Traer personas** y pulse **Descargar plantilla de Excel**.
 2. Llene una fila por persona. Cada asignación de Vida y Ministerio es una columna.
 3. Elija el archivo, revise el resumen y pulse **Importar personas**.
 
@@ -110,11 +110,11 @@ Si una persona **ya existe**, el programa le pregunta y actualiza su ficha en lu
 
 No hay cuentas ni servidor. El responsable entrega un archivo cifrado y decide qué cambios acepta.
 
-1. El responsable agrega al hermano en **Ajustes, Usuarios** y elige qué puede ver o editar.
-2. Prepara su archivo en **Importar y exportar**, y le da la contraseña **por otro medio**.
-3. El hermano instala el programa, pulsa **Abrir archivo recibido** y trabaja en su copia. Si ya había creado una copia principal, abre el archivo en **Importar y exportar, Importar** y pulsa **Usar este archivo**.
-4. Al terminar, pulsa **Devolver mis cambios** y envía ese archivo.
-5. El responsable revisa cada diferencia y le prepara una versión nueva. El hermano la abre en **Inicio**, con **Abrir una versión nueva**.
+1. El responsable agrega al hermano en **Colaboradores** y elige qué puede ver o editar.
+2. Guarda su archivo ahí mismo, y le da la contraseña **por otro medio**.
+3. El hermano instala el programa, pulsa **Abrir archivo recibido** y trabaja en su copia. Si ya había creado una copia principal, abre el archivo en **Colaboradores, Abrir archivo recibido** y pulsa **Usar este archivo**.
+4. Al terminar, entra en **Colaborador**, pulsa **Devolver mis cambios** y envía ese archivo.
+5. El responsable revisa cada diferencia y le prepara una versión nueva. El hermano la abre en **Colaborador**, con **Abrir una versión nueva**.
 
 ## Actualizar
 
