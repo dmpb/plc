@@ -1,4 +1,4 @@
-# PLC · Sistema de congregación
+# PLC
 
 Programa de escritorio para llevar la administración de una congregación: personas, grupos, informes, reuniones, territorios y formularios. Funciona sin internet y guarda los datos **cifrados, solo en su equipo**.
 
