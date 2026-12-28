@@ -141,7 +141,9 @@ No hay cuentas ni servidor. El responsable entrega un archivo cifrado y decide q
 
 Hasta la versión 1.4.0, el botón se llama **Respaldar, cerrar e instalar** y abre el instalador: siga los pasos y, en Mac, elija **Reemplazar**. Lo mismo ocurre si el equipo no permite reemplazar el programa solo.
 
-Los datos se guardan aparte del programa y se conservan. Conviene que todos los que comparten datos usen la misma versión.
+Los datos se guardan aparte del programa y se conservan. Quienes comparten datos deben actualizar **todos a la vez**: una versión anterior no abre los archivos de la nueva. Antes, el responsable debe revisar los cambios que le hayan devuelto.
+
+Desde la versión 1.12.0 el programa se llama **PLC**. La primera vez que entre, guarda un respaldo y adapta los datos; después ya no se abren con una versión anterior.
 
 El botón existe desde la versión 1.2.0. Si tiene una anterior, descargue la nueva desde esta página.
 
