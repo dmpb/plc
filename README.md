@@ -1,6 +1,6 @@
 # PLC · Sistema de congregación
 
-Programa de escritorio para llevar la administración de una congregación: personas, grupos, informes, reuniones y formularios. Funciona sin internet y guarda los datos **cifrados, solo en su equipo**.
+Programa de escritorio para llevar la administración de una congregación: personas, grupos, informes, reuniones, territorios y formularios. Funciona sin internet y guarda los datos **cifrados, solo en su equipo**.
 
 **[Descargar la última versión](https://github.com/dmpb/plc/releases/latest)** para Mac o Windows.
 
@@ -17,6 +17,7 @@ Programa de escritorio para llevar la administración de una congregación: pers
 - [Instalar](#instalar)
 - [Primeros pasos](#primeros-pasos)
 - [Importar personas desde Excel](#importar-personas-desde-excel)
+- [Descargar el mapa de territorios](#descargar-el-mapa-de-territorios)
 - [Trabajar con otros hermanos](#trabajar-con-otros-hermanos)
 - [Actualizar](#actualizar)
 - [Respaldos](#respaldos)
@@ -31,8 +32,10 @@ Programa de escritorio para llevar la administración de una congregación: pers
 | **Personas** | Fichas, filtros, asignaciones que puede atender cada uno, disponibilidad y mudanzas |
 | **Grupos y Responsabilidades** | Grupos de predicación, encargados y listas para imprimir |
 | **Servicio del campo** | Informes del mes, asistencia, cierre y totales |
+| **Territorios** | Trazos sobre un mapa real, asignaciones, avisos, tarjeta S-12, registro S-13 y plano general |
+| **Predicación** | Salidas de cada semana, predicación pública, visitas a los grupos y campañas |
 | **Vida y Ministerio** | Programa semanal a partir de la Guía en EPUB o escrito a mano, con avisos de choques |
-| **Discursos** | Bosquejos, oradores y programa del fin de semana |
+| **Discursos** | Bosquejos, oradores, programa del fin de semana y discursos en otras congregaciones |
 | **Sonido y Limpieza** | Turnos y avisos si alguien tiene dos tareas a la vez |
 | **Calendario** | Visitas, asambleas y Conmemoración, que ajustan las reuniones de esa semana |
 | **Formularios** | Rellena S-21, S-1, S-88 y S-89, y prepara el programa S-140 |
@@ -51,6 +54,10 @@ Los formularios oficiales y la Guía no vienen incluidos: cada usuario elige sus
 **Vida y Ministerio**
 
 ![Programa de una semana de Vida y Ministerio con las partes asignadas](capturas/vida-y-ministerio.png)
+
+**Territorios**
+
+![Mapa con tres territorios de ejemplo y la ficha de uno](capturas/territorios.png)
 
 </details>
 
@@ -106,6 +113,16 @@ También puede usar su propio archivo: el programa reconoce los encabezados habi
 
 Si una persona **ya existe**, el programa le pregunta y actualiza su ficha en lugar de duplicarla. Los datos del archivo reemplazan a los anteriores; las celdas vacías no borran nada.
 
+## Descargar el mapa de territorios
+
+El mapa no viene en el instalador. Se descarga una vez y después funciona sin internet.
+
+1. Entre en **Territorios**.
+2. Elija todo el Perú o solo su departamento, que pesa mucho menos.
+3. Pulse el botón de descarga, que dice qué mapa eligió.
+
+Por ahora solo hay mapas del Perú. Los territorios que trace se guardan cifrados en su equipo y no se envían a ningún sitio.
+
 ## Trabajar con otros hermanos
 
 No hay cuentas ni servidor. El responsable entrega un archivo cifrado y decide qué cambios acepta.
@@ -138,19 +155,19 @@ El botón existe desde la versión 1.2.0. Si tiene una anterior, descargue la nu
 ## Privacidad y seguridad
 
 - **Datos cifrados.** La base usa AES-256 y la clave se protege con su contraseña mediante Argon2id.
-- **Sin conexión.** El programa bloquea su propio acceso a internet. La única excepción es buscar y descargar actualizaciones, y solo cuando usted pulsa el botón.
-- **Nada se envía.** No hay estadísticas de uso ni informes de errores. Al buscar actualizaciones, GitHub ve la dirección de internet del equipo, como cualquier sitio que visite.
+- **Sin conexión.** El programa bloquea su propio acceso a internet. Las únicas excepciones son las actualizaciones y el mapa de territorios, y solo cuando usted pulsa el botón.
+- **Nada se envía.** No hay estadísticas de uso ni informes de errores. Al buscar actualizaciones o descargar el mapa, GitHub ve la dirección de internet del equipo, como cualquier sitio que visite. Si descarga el mapa de un departamento, también ve cuál pidió.
 - **Descargas comprobadas.** El programa compara cada actualización con la huella SHA-256 publicada y la descarta si no coincide.
 - **Límite del cifrado.** Protege si alguien roba o copia el archivo. No protege si el equipo tiene un virus o si alguien lo usa con el programa abierto.
 
-Aquí solo se publican los instaladores y esta documentación. No hay datos de ninguna congregación.
+Aquí solo se publican los instaladores, los mapas y esta documentación. No hay datos de ninguna congregación.
 
 ## Preguntas frecuentes
 
 <details>
 <summary><strong>Olvidé la contraseña</strong></summary>
 
-En la pantalla de entrada, pulse **Olvidé la contraseña** y use el código de recuperación.
+En la pantalla de entrada, pulse **Olvidé la contraseña** y use el código de recuperación. También abre los respaldos.
 </details>
 
 <details>
